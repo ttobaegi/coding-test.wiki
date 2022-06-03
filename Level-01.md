@@ -4,3 +4,7 @@
 ### 4. 입력 (Input)
 ### 5. 조건문 (If)
 ### 6. 단순 반복문(loop)
+
+# Level 02
+### 1. 다중 반복문 (Multiple loops)
+### 2. 배열 (Array)
