@@ -1,10 +1,14 @@
-### 1. Introduction - 컴퓨터 프로그래밍에 대한 이해
-### 2. 출력 (Output)
-### 3. 변수와 자료형 : 정수와 실수 (variable)
-### 4. 입력 (Input)
-### 5. 조건문 (If)
-### 6. 단순 반복문(loop)
+### Introduction - 컴퓨터 프로그래밍에 대한 이해
+### 출력 (Output)
+### 변수와 자료형 : 정수와 실수 (variable)
+### 입력 (Input)
+### 조건문 (If)
 
-# Level 02
-### 1. 다중 반복문 (Multiple loops)
-### 2. 배열 (Array)
+# Level 01 반복문
+## [_Loop Problems_]()
+### 단순 반복문(loop)
+### 다중 반복문 (Multiple loops)
+
+# Level 02 배열
+## [_Array Problems_]()
+### 배열 (Array)
