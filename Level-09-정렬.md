@@ -5,4 +5,4 @@
 ### 4. 퀵 정렬 (Quick Sort)
 ### 5. 구조체 (Struct)
 
-#### [Sorting Problems](https://github.com/ttobaegi/algorithm/issues?q=is%3Aissue+is%3Aopen+label%3ASorting)
+### [Sorting Problems](https://github.com/ttobaegi/algorithm/issues?q=is%3Aissue+is%3Aopen+label%3ASorting)
