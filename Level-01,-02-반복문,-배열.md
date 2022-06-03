@@ -9,6 +9,3 @@
 ### 단순 반복문(loop)
 ### 다중 반복문 (Multiple loops)
 
-# Level 02 배열
-## [_Array Problems_]()
-### 배열 (Array)
